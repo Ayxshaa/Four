@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'bae';
+    background-color: #FAF5EC;
+}
+@font-face {
+    font-family: 'bae';
+    src: url(./font/Bebas\ Neue\ SemiRounded\ Regular.otf);
+}
+.nav{
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -50px;
+}
+.logo{
+    height: 150px;
+    width: 150px;
+}
+.extra{
+    display: flex;
+    gap: 70px;
+    font-size: 17px;
+}
+.home{
+    color: #1A5B3A;
+}
+
+.about{
+  text-decoration: none;
+    color: #1A5B3A;   
+}
+.services{
+     text-decoration: none;
+    color: #1A5B3A;
+}
+.contact{
+     text-decoration: none;
+    color: #1A5B3A;
+}
+
+.search{
+    height: 50px;
+    width: 200px;
+    border: 1px solid;
+    border-radius: 20px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.searchlogo{
+    height: 20px;
+    width: 20px;
+}
+.line{
+    height: 20px;
+    width: 1px;
+    background-color: black;
+}
+
+.cart{
+    height: 20px;
+    width: 20px;
+}
+.searching{
+     text-transform: lowercase !important;
+    font-size: 10px;
+}
