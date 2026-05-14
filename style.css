@@ -15,11 +15,11 @@ html,body{
     src: url(./font/Bebas\ Neue\ SemiRounded\ Regular.otf);
 }
 .nav{
-    height: 200px;
+    height: 150px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-top: -50px;
+    margin-top: -40px;
 }
 .logo{
     height: 150px;
@@ -48,7 +48,7 @@ html,body{
 }
 
 .search{
-    height: 50px;
+    height: 30px;
     width: 200px;
     border: 1px solid;
     border-radius: 20px;
@@ -56,6 +56,17 @@ html,body{
     display: flex;
     align-items: center;
     justify-content: space-evenly;
+}
+.search-first{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 50px;
+}
+.search-second{
+    display: flex;
+    align-items: center;
+    gap: 5px;
 }
 .searchlogo{
     height: 20px;
@@ -74,4 +85,250 @@ html,body{
 .searching{
      text-transform: lowercase !important;
     font-size: 10px;
+}
+
+.four-upper{
+    height: 15px;
+    width: 15px;
+    font-size: 10px;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    background-color: red;
+    margin-bottom: 30px;
+}
+
+.mid-section{
+    height: 600px;
+    display: flex;
+}
+.mid-one{
+    height: 80%;
+    width: 33.3%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    
+
+}
+
+.real{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 40px;
+    width: 170px;
+    text-align: center;
+    line-height: 1em;
+    border-radius: 50px;
+    margin-right: 200px;
+    border: 1px solid #62912C;
+    background-color: #E8E9D5;
+}
+.real-line{
+    font-weight: 100;
+    color: #62912C;
+    font-weight: 100;
+}
+
+.grilled{
+    height: 200px;
+    width: 500px;
+    margin-left: 100px;
+    line-height: -10em;
+    word-spacing: 0.1em;
+}
+.text-heading{
+    font-size: 80px;
+    
+}
+.line-img{
+    height: 80px;
+    width: 250px;
+    margin-right: -70px;
+    margin-top: -48px;
+}
+
+.cards-section{
+    display: flex;
+    align-items: end;
+    gap:50px;
+}
+.addToCart{
+        height: 50px;
+    width: 180px;
+    border-radius: 50px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid gray;
+    padding: 10px;
+    margin-top: 80px;
+}
+.cartImage{
+    height: 50px;
+    width: 60px;
+}
+.addToCart-line{
+    color: white;
+}
+
+.quantity{
+    height: 50px;
+    width: 180px;
+    border-radius: 50px;
+    background-color: rgb(245, 245, 245);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+.line-minus{
+    height: 20px;
+    width: 1px;
+    background-color: black;
+}
+.minus{
+    height: 20px;
+    width: 20px;
+}
+.plus{
+      height: 20px;
+    width: 20px;
+}
+.number{
+    color: red;
+}
+.features-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.same{
+    height: 50px;
+    width: 60px;
+}
+
+.natural{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.feat{
+    font-size: 15px;
+}
+.feat-para{
+    font-size: 10px;
+    text-transform: lowercase !important;
+}
+.mid-two{
+ 
+    margin-bottom: 20px;
+}
+.main-img{
+    height: 600px;
+    width: 600px;
+    overflow: hidden;
+    margin-bottom: 50px;
+}
+
+.three-img{
+    height: 70px;
+    width: 80px;
+}
+
+.chilli{
+    display: flex;
+    align-items: center;
+}
+
+.text-three{
+    font-size: 15px;
+}
+.para-text{
+    font-size: 10px;
+}
+
+.mid-three{
+    display: flex;
+    flex-direction: column;
+     margin-top: 100px;
+     gap: 10px;
+}
+
+.dottedline{
+    height: 50px;
+    width: 0;
+    border-left: 2px dotted black;
+    margin-left: 40px;
+    padding-bottom: 20px;
+}
+
+.bottom{
+    background-color: #62912C;
+    display: flex;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -20px;
+    height: 150px;
+    background-image: url(./assets/green-bg.png);
+    padding: 30px;
+}
+.btm-one{
+    width: 20%;
+    background-color: aquamarine;
+}
+
+.btm-one-text{
+    font-size: 30px;
+    color: white;
+}
+.btm-one-arrow{
+   height: 60px;
+   width: 60px;
+   display: flex;
+   align-items: center;
+   gap: 30px;
+}
+.arrow-left{
+    transform: scale(1.8);
+   border-radius: 50px;
+   background-color: rgb(181, 180, 180);
+   color: gray;
+}
+.arrow-right{
+    color: #1A5B3A;
+     transform: scale(1.8);
+   border-radius: 50px;
+   background-color: rgb(181, 180, 180);
+}
+
+.btm-two{
+    height: 100px;
+    width: 80%;
+    background-color: #1A5B3A;
+}
+
+.first-btm{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.ratings{
+ height: 50px;
+ width: 20px;
+}
+
+.onion{
+    height: 80px;
+    width: 80px;
 }
